@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>홍천군 버스노선표 — 시내버스 87개 노선 · 정류장 4,515곳 · 시외·고속·공항버스 | 홍천군 생활정보</title>
+<meta name="description" content="홍천군 시내버스 87개 노선의 기점·종점과 정류장 4,515곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 터미널·역에서 출발하는 시외 노선 14개의 행선지·요금·출발 시각도 함께 실었습니다. ">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://seosan-info.github.io/hongcheon/guide/bus/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="홍천군 버스노선표 — 시내버스 87개 노선 · 정류장 4,515곳 · 시외·고속·공항버스 | 홍천군 생활정보">
+<meta property="og:description" content="홍천군 시내버스 87개 노선의 기점·종점과 정류장 4,515곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 터미널·역에서 출발하는 시외 노선 14개의 행선지·요금·출발 시각도 함께 실었습니다. ">
+<meta property="og:url" content="https://seosan-info.github.io/hongcheon/guide/bus/">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--ink:#16211c;--ink2:#3d4a44;--muted:#79847e;--paper:#fff;--bg:#f5f6f2;
+--line:#e3e7e1;--line2:#edf0ea;--green:#1f6b52;--green-d:#155141;--green-s:#e8f2ec;
+--gold:#a97512;--gold-s:#fbf2dd;--blue:#2f5f9e;--blue-s:#eaf0f9}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.6;font-size:15px;
+font-family:"Pretendard","Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+letter-spacing:-.012em;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px}
+header.top{background:var(--paper);border-bottom:1px solid var(--line)}
+header.top .wrap{padding:12px 16px}
+header.top .back{display:inline-block;font-size:13px;font-weight:700;text-decoration:none;color:var(--green)}
+header.top .site{margin:6px 0 0;font-size:12px;color:var(--muted)}
+main{padding:22px 0 40px}
+h1{font-size:21px;line-height:1.36;margin:0 0 10px;word-break:keep-all}
+.lead{margin:0 0 6px;color:var(--ink2);font-size:14px;word-break:keep-all}
+.stamp{margin:0 0 18px;font-size:12px;color:var(--muted)}
+nav.toc{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 20px}
+nav.toc b{display:block;font-size:12px;color:var(--muted);margin:0 0 6px;font-weight:700}
+nav.toc ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+nav.toc a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+text-decoration:none;font-size:12.5px;font-weight:700;color:var(--green-d)}
+h2{font-size:17px;margin:26px 0 8px;padding-top:8px;border-top:1px solid var(--line);word-break:keep-all}
+h2 .n{font-size:13px;font-weight:700;color:var(--gold);margin-left:4px}
+h3{font-size:14.5px;margin:16px 0 6px;color:var(--ink2);word-break:keep-all}
+h3 .n{font-size:12.5px;font-weight:700;color:var(--muted);margin-left:4px}
+p.note,div.note{font-size:12.5px;color:var(--muted);margin:6px 0 12px;word-break:keep-all}
+ul.list{list-style:none;margin:0;padding:0}
+ul.list>li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0 0 8px}
+.nm{font-size:15px;font-weight:800;word-break:keep-all;overflow-wrap:anywhere}
+.meta,.addr,.hours,.desc,.fee,.age{font-size:13px;color:var(--ink2);margin:2px 0 0;overflow-wrap:anywhere;word-break:keep-all}
+.meta{color:var(--muted);font-size:12.5px}
+.tel{font-size:13px;margin:3px 0 0;overflow-wrap:anywhere}
+.tel a{font-weight:700;text-decoration:none;color:var(--green-d)}
+.badges{list-style:none;display:flex;flex-wrap:wrap;gap:4px;margin:5px 0 0;padding:0}
+.badges li{font-size:11.5px;font-weight:700;color:var(--gold);background:var(--gold-s);
+border-radius:5px;padding:2px 6px}
+.links{margin:7px 0 0;font-size:12.5px;display:flex;gap:6px;flex-wrap:wrap}
+.links a{display:inline-block;padding:3px 9px;border-radius:999px;border:1px solid var(--green-s);
+background:var(--green-s);color:var(--green-d);text-decoration:none;font-weight:700}
+.scrollwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper);margin:0 0 12px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:7px 9px;border-bottom:1px solid var(--line2);text-align:left;vertical-align:top;white-space:nowrap}
+th{background:#fafbf8;font-size:12px;color:var(--ink2)}
+td.w{white-space:normal;min-width:120px}
+td.cell{white-space:normal;overflow-wrap:anywhere}
+.sum{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:6px}
+.sum li{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font-size:13.5px}
+.sum b{color:var(--gold)}
+.card{display:block;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+padding:11px 13px;margin:0 0 8px;text-decoration:none;color:inherit}
+.card b{display:block;font-size:15px;font-weight:800}
+.card span{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.card em{font-style:normal;color:var(--gold);font-weight:800}
+footer{border-top:1px solid var(--line);background:var(--paper);padding:20px 0 34px;font-size:13px;color:var(--muted)}
+footer h2{font-size:13.5px;border-top:0;margin:0 0 8px;padding:0;color:var(--ink2)}
+footer ul{list-style:none;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+footer ul a{display:inline-block;padding:5px 10px;border-radius:999px;background:var(--green-s);
+color:var(--green-d);text-decoration:none;font-weight:700;font-size:12.5px}
+footer .fine{font-size:12px;line-height:1.6;margin:0}
+@media (max-width:420px){h1{font-size:19.5px}body{font-size:14.5px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홍천군 생활정보", "item": "https://seosan-info.github.io/hongcheon/"}, {"@type": "ListItem", "position": 2, "name": "생활정보 가이드", "item": "https://seosan-info.github.io/hongcheon/guide/"}, {"@type": "ListItem", "position": 3, "name": "버스노선표", "item": "https://seosan-info.github.io/hongcheon/guide/bus/"}]}</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="../../">← 홍천군 생활정보 열기</a>
+<p class="site">홍천군 생활정보</p>
+</div></header>
+<main><div class="wrap">
+<h1>홍천군 버스노선표 — 시내버스 87개 노선 · 정류장 4,515곳 · 시외·고속·공항버스</h1>
+<p class="lead">홍천군 시내버스 87개 노선의 기점·종점과 정류장 4,515곳을 노선별 순서대로 표로 정리했습니다. 노선마다 지나는 정류장 이름을 순서대로 적었습니다. 터미널·역에서 출발하는 시외 노선 14개의 행선지·요금·출발 시각도 함께 실었습니다. </p>
+<p class="stamp">자료 기준 2026-12-12 · 원본 사이트의 자료를 그대로 옮겨 적었습니다.</p>
+<nav class="toc"><b>다른 목록 보기</b><ul><li><a href="../">📋 가이드 전체</a></li><li><a href="../hospital/">🏥 병의원·약국</a></li><li><a href="../mart/">🛒 마트·편의</a></li><li><a href="../sports/">💪 운동·체육</a></li><li><a href="../kids/">🛝 놀이터·키즈</a></li><li><a href="../trip/">🚗 아이 나들이</a></li><li><a href="../event/">🎉 축제·공연</a></li><li><a href="../deal/">🎁 내주변할인</a></li><li><a href="../bus/">🚌 버스노선표</a></li><li><a href="../dong/">🏘️ 동·읍·면별</a></li></ul></nav>
+<h2>터미널 안내</h2>
+<p class="desc">홍천종합버스터미널 — 강원특별자치도 홍천군 홍천읍 홍천로 301 · 1688-9212 · 2026. 12. 12.</p>
+<h2>시외 노선 시간표</h2>
+<p class="note">터미널(역)에서 출발하는 노선별 시각입니다.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>행선지</th><th>구분</th><th>요금</th><th>소요</th><th>출발 시각</th><th>횟수</th><th>비고</th></tr></thead><tbody>
+<tr><td class="cell">동서울종합터미널</td><td class="cell">광역</td><td class="cell">-</td><td class="cell">01:10</td><td class="cell">06:00 · 06:40 · 07:30 · 08:00 · 08:30 · 08:40 · 09:00 · 09:15 · 09:30 · 10:00 · 10:50 · 11:10 · 11:30 · 11:45 · 12:20 · 12:40 · 13:30 · 14:00 · 14:40 · 15:00 · 15:30 · 16:00 · 16:30 · 17:00 · 17:30 · 17:45 · 18:00 · 18:30 · 19:00 · 19:30 · 20:25 · 20:30 · 21:00 · 21:30</td><td class="cell">34</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">성남종합버스터미널</td><td class="cell">광역</td><td class="cell">-</td><td class="cell">01:49</td><td class="cell">06:30 · 11:20 · 15:50 · 19:20</td><td class="cell">4</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">고양종합터미널</td><td class="cell">광역</td><td class="cell">-</td><td class="cell">01:38</td><td class="cell">09:05 · 15:05 · 20:05</td><td class="cell">3</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">인천종합터미널</td><td class="cell">광역</td><td class="cell">-</td><td class="cell">02:32</td><td class="cell">07:00 · 09:00 · 11:00 · 13:00 · 17:00</td><td class="cell">5</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">의정부시외버스터미널</td><td class="cell">광역</td><td class="cell">-</td><td class="cell">01:27</td><td class="cell">10:50 · 14:00 · 19:00</td><td class="cell">3</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">하남시버스환승공영차고지</td><td class="cell">광역</td><td class="cell">-</td><td class="cell">01:21</td><td class="cell">07:00 · 17:00</td><td class="cell">2</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">춘천시외버스터미널</td><td class="cell">시외</td><td class="cell">-</td><td class="cell">00:40</td><td class="cell">07:15 · 07:35 · 08:05 · 08:15 · 08:35 · 09:20 · 10:05 · 10:55 · 11:45 · 12:10 · 12:45 · 13:30 · 13:50 · 14:50 · 15:30 · 16:30 · 17:20 · 18:20 · 18:35 · 18:55 · 19:15 · 19:55 · 20:45 · 21:10 · 21:30 · 21:55 · 22:20</td><td class="cell">27</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">원주시외버스터미널</td><td class="cell">시외</td><td class="cell">-</td><td class="cell">01:11</td><td class="cell">07:05 · 07:40 · 08:10 · 08:40 · 09:15 · 09:25 · 09:55 · 10:45 · 11:00 · 11:30 · 11:50 · 12:40 · 12:55 · 13:30 · 13:35 · 14:15 · 14:45 · 15:00 · 15:15 · 15:45 · 15:50 · 16:30 · 17:15 · 17:55 · 18:35 · 19:20 · 20:00 · 20:45 · 21:25 · 22:05</td><td class="cell">30</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">횡성시외버스터미널</td><td class="cell">시외</td><td class="cell">-</td><td class="cell">00:43</td><td class="cell">07:05 · 07:40 · 08:10 · 08:40 · 09:15 · 09:25 · 09:55 · 10:45 · 11:30 · 11:50 · 12:40 · 12:55 · 13:30 · 13:35 · 14:15 · 14:45 · 15:00 · 15:15 · 15:45 · 15:50 · 16:30 · 17:15 · 17:55 · 18:35 · 19:20 · 20:00 · 20:45 · 21:25 · 22:05</td><td class="cell">29</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">속초시외버스터미널</td><td class="cell">시외</td><td class="cell">-</td><td class="cell">01:37</td><td class="cell">07:30 · 08:00 · 08:50 · 10:00 · 11:30 · 12:05 · 13:10 · 13:30 · 14:00 · 15:10 · 16:00 · 18:00 · 18:30 · 19:30</td><td class="cell">14</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">양구시외버스터미널</td><td class="cell">시외</td><td class="cell">-</td><td class="cell">01:08</td><td class="cell">10:00 · 11:20 · 17:40 · 18:30 · 19:30</td><td class="cell">5</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">대전복합터미널</td><td class="cell">시외</td><td class="cell">-</td><td class="cell">03:11</td><td class="cell">09:25 · 09:55 · 11:50 · 13:35 · 15:50</td><td class="cell">5</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">청주시외버스터미널</td><td class="cell">시외</td><td class="cell">-</td><td class="cell">02:37</td><td class="cell">09:25 · 09:55 · 11:50 · 15:50</td><td class="cell">4</td><td class="cell">평일 기준</td></tr>
+<tr><td class="cell">전주시외버스공용터미널</td><td class="cell">시외</td><td class="cell">-</td><td class="cell">04:06</td><td class="cell">11:00 · 12:55 · 15:00</td><td class="cell">3</td><td class="cell">평일 기준</td></tr>
+</tbody></table></div>
+<h2>시내버스 노선 목록</h2>
+<p class="note">노선 87개와 정류장 4,515곳입니다. 자료 기준 2026-12-12. 출처: 국토교통부 TAGO 홍천군(도시코드 32310) 노선·정류장 데이터(2026-12-12) — 노선별 경유 정류소 순서·정류장 좌표 교차 확인.</p>
+<div class="scrollwrap"><table>
+<thead><tr><th>노선</th><th>종류</th><th>기점</th><th>종점</th><th>정류장</th></tr></thead><tbody>
+<tr><td class="cell">51</td><td class="cell">농어촌(일반)버스</td><td class="cell">서석환승정류장</td><td class="cell">서석환승정류장</td><td class="cell">5</td></tr>
+<tr><td class="cell">81</td><td class="cell">농어촌(일반)버스</td><td class="cell">창촌환승정류장</td><td class="cell">창촌환승정류장</td><td class="cell">26</td></tr>
+<tr><td class="cell">82</td><td class="cell">농어촌(일반)버스</td><td class="cell">창촌환승정류장</td><td class="cell">창촌환승정류장</td><td class="cell">5</td></tr>
+<tr><td class="cell">83</td><td class="cell">농어촌(일반)버스</td><td class="cell">창촌환승정류장</td><td class="cell">창촌환승정류장</td><td class="cell">13</td></tr>
+<tr><td class="cell">인제</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">리빙스턴교</td><td class="cell">49</td></tr>
+<tr><td class="cell">인제</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">현리시외버스터미널</td><td class="cell">58</td></tr>
+<tr><td class="cell">인제</td><td class="cell">농어촌(일반)버스</td><td class="cell">현리시외버스터미널</td><td class="cell">홍천터미널</td><td class="cell">61</td></tr>
+<tr><td class="cell">인제</td><td class="cell">농어촌(일반)버스</td><td class="cell">현리시외버스터미널</td><td class="cell">홍천터미널</td><td class="cell">64</td></tr>
+<tr><td class="cell">인제</td><td class="cell">농어촌(일반)버스</td><td class="cell">창촌환승정류장</td><td class="cell">현리시외버스터미널</td><td class="cell">21</td></tr>
+<tr><td class="cell">110</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">39</td></tr>
+<tr><td class="cell">111</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">51</td></tr>
+<tr><td class="cell">112</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">49</td></tr>
+<tr><td class="cell">113</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">67</td></tr>
+<tr><td class="cell">115</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">58</td></tr>
+<tr><td class="cell">116</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">51</td></tr>
+<tr><td class="cell">120</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">95</td></tr>
+<tr><td class="cell">133</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">28</td></tr>
+<tr><td class="cell">150</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">53</td></tr>
+<tr><td class="cell">155</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">65</td></tr>
+<tr><td class="cell">171</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">68</td></tr>
+<tr><td class="cell">172</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">66</td></tr>
+<tr><td class="cell">173</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">68</td></tr>
+<tr><td class="cell">190</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">75</td></tr>
+<tr><td class="cell">199</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">42</td></tr>
+<tr><td class="cell">201</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">41</td></tr>
+<tr><td class="cell">211</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">79</td></tr>
+<tr><td class="cell">220</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">56</td></tr>
+<tr><td class="cell">230</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">75</td></tr>
+<tr><td class="cell">231</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">84</td></tr>
+<tr><td class="cell">232</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">78</td></tr>
+<tr><td class="cell">235</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">71</td></tr>
+<tr><td class="cell">251</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">70</td></tr>
+<tr><td class="cell">252</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">104</td></tr>
+<tr><td class="cell">260</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">77</td></tr>
+<tr><td class="cell">280</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">102</td></tr>
+<tr><td class="cell">311</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">26</td></tr>
+<tr><td class="cell">312</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">27</td></tr>
+<tr><td class="cell">313</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">43</td></tr>
+<tr><td class="cell">320</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">52</td></tr>
+<tr><td class="cell">330</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">28</td></tr>
+<tr><td class="cell">335</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">31</td></tr>
+<tr><td class="cell">339</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">29</td></tr>
+<tr><td class="cell">380</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">56</td></tr>
+<tr><td class="cell">390</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">34</td></tr>
+<tr><td class="cell">500</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">서석환승정류장</td><td class="cell">45</td></tr>
+<tr><td class="cell">501</td><td class="cell">농어촌(일반)버스</td><td class="cell">서석환승정류장</td><td class="cell">홍천터미널</td><td class="cell">51</td></tr>
+<tr><td class="cell">560</td><td class="cell">농어촌(일반)버스</td><td class="cell">서석환승정류장</td><td class="cell">서석환승정류장</td><td class="cell">5</td></tr>
+<tr><td class="cell">561</td><td class="cell">농어촌(일반)버스</td><td class="cell">서석환승정류장</td><td class="cell">서석환승정류장</td><td class="cell">8</td></tr>
+<tr><td class="cell">580</td><td class="cell">농어촌(일반)버스</td><td class="cell">서석환승정류장</td><td class="cell">서석환승정류장</td><td class="cell">20</td></tr>
+<tr><td class="cell">581</td><td class="cell">농어촌(일반)버스</td><td class="cell">창촌환승정류장</td><td class="cell">서석환승정류장</td><td class="cell">14</td></tr>
+<tr><td class="cell">590</td><td class="cell">농어촌(일반)버스</td><td class="cell">서석환승정류장</td><td class="cell">서석환승정류장</td><td class="cell">11</td></tr>
+<tr><td class="cell">600</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">31</td></tr>
+<tr><td class="cell">601</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">38</td></tr>
+<tr><td class="cell">610</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">42</td></tr>
+<tr><td class="cell">611</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">63</td></tr>
+<tr><td class="cell">612</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">41</td></tr>
+<tr><td class="cell">613</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">36</td></tr>
+<tr><td class="cell">630</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">55</td></tr>
+<tr><td class="cell">631</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">58</td></tr>
+<tr><td class="cell">633</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">69</td></tr>
+<tr><td class="cell">650</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">56</td></tr>
+<tr><td class="cell">651</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">58</td></tr>
+<tr><td class="cell">703</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">110</td></tr>
+<tr><td class="cell">750</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">서석환승정류장</td><td class="cell">61</td></tr>
+<tr><td class="cell">750</td><td class="cell">농어촌(일반)버스</td><td class="cell">서석환승정류장</td><td class="cell">홍천터미널</td><td class="cell">63</td></tr>
+<tr><td class="cell">751</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">서석환승정류장</td><td class="cell">68</td></tr>
+<tr><td class="cell">751</td><td class="cell">농어촌(일반)버스</td><td class="cell">서석환승정류장</td><td class="cell">홍천터미널</td><td class="cell">70</td></tr>
+<tr><td class="cell">752</td><td class="cell">농어촌(일반)버스</td><td class="cell">서석환승정류장</td><td class="cell">홍천터미널</td><td class="cell">67</td></tr>
+<tr><td class="cell">980</td><td class="cell">농어촌(일반)버스</td><td class="cell">창촌환승정류장</td><td class="cell">창촌환승정류장</td><td class="cell">20</td></tr>
+<tr><td class="cell">110-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">37</td></tr>
+<tr><td class="cell">115-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">57</td></tr>
+<tr><td class="cell">133-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">29</td></tr>
+<tr><td class="cell">150-2</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">54</td></tr>
+<tr><td class="cell">155-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">67</td></tr>
+<tr><td class="cell">201-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">40</td></tr>
+<tr><td class="cell">212-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">81</td></tr>
+<tr><td class="cell">220-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">56</td></tr>
+<tr><td class="cell">231-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">86</td></tr>
+<tr><td class="cell">235-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">71</td></tr>
+<tr><td class="cell">270-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">65</td></tr>
+<tr><td class="cell">280-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">102</td></tr>
+<tr><td class="cell">320-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">53</td></tr>
+<tr><td class="cell">330-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">26</td></tr>
+<tr><td class="cell">380-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">56</td></tr>
+<tr><td class="cell">390-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">홍천터미널</td><td class="cell">33</td></tr>
+<tr><td class="cell">500-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">서석환승정류장</td><td class="cell">홍천터미널</td><td class="cell">49</td></tr>
+<tr><td class="cell">501-1</td><td class="cell">농어촌(일반)버스</td><td class="cell">홍천터미널</td><td class="cell">서석환승정류장</td><td class="cell">53</td></tr>
+</tbody></table></div>
+<h2>노선별 정류장</h2>
+<h3>노선별 정류장 순서</h3>
+<p class="nm" style="margin-top:12px">51번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>서석환승정류장 → 서석환승정류장</b> (5개 정류장) — 서석터미널 · 생곡1리 · 생곡2리 · 생곡1리 · 서석터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%2051%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">81번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>창촌환승정류장 → 창촌환승정류장</b> (26개 정류장) — 내면시외버스터미널 · 절애 · 원당 · 원당삼거리 · 광원리 · 새터 · 광원리 · 광원 · 삼봉자연휴양림 · 명개 · 목맥동입구 · 명개리 · 목맥동 · 목맥동 · 명개리 · 목맥동입구 · 명개 · 삼봉자연휴양림 · 광원 · 광원리 · 새터 · 광원리 · 원당삼거리 · 원당 · 절애 · 내면시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%2081%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">82번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>창촌환승정류장 → 창촌환승정류장</b> (5개 정류장) — 내면시외버스터미널 · 소한동입구 · 소한동종점 · 소한동입구 · 내면시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%2082%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">83번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>창촌환승정류장 → 창촌환승정류장</b> (13개 정류장) — 내면시외버스터미널 · 창촌초등학교 · 창촌리.양수교 · 자운 · 자운1리 · 새목 · 운두종점 · 새목 · 자운1리 · 자운 · 창촌리.양수교 · 창촌초등학교 · 내면시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%2083%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">인제번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 리빙스턴교</b> (49개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 화양강휴게소 · 철정리 · 철정3리.향교골입구 · 역내리.가래뜰 · 역내리.평천.가리산휴양림 · 자은1리.원동입구 · 장남1리.남덕동 · 장남2리.거니고개 · 오개탕 · 어론초교 · 어론리 · 신남터미널 · 상수내리 · 신월리 · 신월리 · 신월리종점 · 신월리 · 신월리 · 상수내리 · 신남 · 문화마을 · 유목동 · 시댁골 · 모루박 · 남전약수터 · 남전2리 · 인제터미널 · 인제터미널 · 리빙스턴교</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20%EC%9D%B8%EC%A0%9C%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">인제번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 현리시외버스터미널</b> (58개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 화양강휴게소 · 철정리 · 철정검문소 · 아오라지 · 솔골 · 화상대1리 · 화상대1리 · 정신들 · 답풍리부대앞 · 답풍리 · 도관1리.떼소 · 도관리 · 사갑 · 석곡리.안실 · 서곡리.받실 · 서곡리 · 와야1리 · 와야리.진거리 · 와야1리 · 미다리 · 중평 · 방아다리 · 고석평 · 상남4리 · 후평동 · 하남2리.광주동 · 하남2리 · 하남2리 · 하남1리 · 현6리.매화촌 · 백암 · 기린아파트 · 현리시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20%EC%9D%B8%EC%A0%9C%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">인제번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>현리시외버스터미널 → 홍천터미널</b> (61개 정류장) — 현리시외버스터미널 · 기린아파트 · 백암 · 현6리.매화촌 · 하남1리 · 하남2리 · 하남2리 · 하남2리.광주동 · 후평동 · 상남4리 · 고석평 · 방아다리 · 중평 · 미다리 · 와야1리 · 와야리.진거리 · 와야1리 · 서곡리 · 서곡리.받실 · 석곡리.안실 · 사갑 · 도관리 · 도관1리.떼소 · 답풍리 · 답풍리부대앞 · 정신들 · 화상대1리 · 화상대1리 · 솔골 · 아오라지 · 2리입구 · 철정검문소 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20%EC%9D%B8%EC%A0%9C%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">인제번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>현리시외버스터미널 → 홍천터미널</b> (64개 정류장) — 현리시외버스터미널 · 기린아파트 · 백암 · 현6리.매화촌 · 하남1리 · 하남2리 · 하남2리 · 하남2리.광주동 · 후평동 · 식전동 · 양지말 · 미산리 · 미산1리 · 미산1리 · 미산1리 · 미산리 · 양지말 · 식전동 · 상남4리 · 고석평 · 방아다리 · 중평 · 미다리 · 와야1리 · 와야리.진거리 · 와야1리 · 서곡리 · 서곡리.받실 · 석곡리.안실 · 사갑 · 도관리 · 도관1리.떼소 · 답풍리 · 답풍리부대앞 · 정신들 · 화상대1리 · 화상대1리 · 솔골 · 아오라지 · 2리입구 · 철정검문소 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20%EC%9D%B8%EC%A0%9C%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">인제번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>창촌환승정류장 → 현리시외버스터미널</b> (21개 정류장) — 내면시외버스터미널 · 창촌초등학교 · 창촌리.양수교 · 자운리 · 괸돌 · 상뱃재승강장 · 율전리 · 신흥동승강장 · 방내3리 · 질과치 · 방내 · 상남4리 · 후평동 · 하남2리.광주동 · 하남2리 · 하남2리 · 하남1리 · 현6리.매화촌 · 백암 · 기린아파트 · 현리시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20%EC%9D%B8%EC%A0%9C%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">110번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (39개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20110%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">111번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (51개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 홍천정보과학고교후문 · 유목정 · 신대1리 · 신대1리(샛말) · 신대1리 · 고음실 · 협신초교 · 시동1리승강장 · 시동교회 · 시동편의점 · 시동마트 · 황금상회 · 매산초교 · 가두둑 · 난터골 · 상창봉 · 삼마치종점 · 원터입구 · 솔골입구 · 솔골승강장 · 삼마치 · 삼마치리 · 금룡사 · 장전평2리 · 장전평1리 · 폐차장 · 영안모자공장 · 무궁화공원 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20111%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">112번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (49개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 무궁화공원 · 영안모자공장 · 폐차장 · 장전평1리 · 장전평(상) · 금룡사 · 삼마치리 · 삼마치 · 삼마치쉼터 · 솔골입구 · 원터입구 · 상창봉 · 난터골 · 가두둑 · 매산초교 · 황금상회 · 시동마트 · 시동편의점 · 시동교회 · 시동1리승강장 · 협신초교 · 고음실 · 신대1리 · 신대1리(샛말) · 신대1리 · 유목정 · 홍천정보과학고교후문 · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20112%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">113번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (67개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 홍천정보과학고교후문 · 유목정 · 신대1리 · 신대1리(샛말) · 신대1리 · 고음실 · 협신초교 · 시동1리승강장 · 시동교회 · 시동편의점 · 시동마트 · 황금상회 · 매산초교 · 가두둑 · 가두둑 · 매산초교 · 황금상회 · 시동마트 · 시동편의점 · 시동교회 · 시동1리승강장 · 협신초교 · 고음실 · 신대1리 · 신대1리(샛말) · 신대1리 · 유목정 · 홍천정보과학고교후문 · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20113%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">115번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (58개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 홍천정보과학고교후문 · 유목정 · 신대1리 · 신대1리(샛말) · 신대1리 · 신대하은승강장 · 신대서은승강장 · 동은승강장 · 시동마트 · 시동편의점 · 시동교회 · 시동1리승강장 · 협신초교 · 고음실 · 신대1리 · 신대1리(샛말) · 신대1리 · 유목정 · 홍천정보과학고교후문 · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20115%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">116번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (51개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 명동리 · 제곡 · 용수리 · 남노일 · 고드래미 · 고드래미 · 남노일 · 용수하교 · 용수리 · 제곡 · 명동리 · 용수입구 · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20116%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">120번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (95개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 강원생활과학고앞 · 유목정리 · 삼성리 · 삼성2리 · 다대1리 · 다대리 · 다대2리 · 용두터미널 · 용두3리 · 가현리 · 비룡리 · 비룡리다리골 · 비룡육교 · 포돌이정류장 · 봉상2리보뜰마을 · 봉상삼거리 · 봉상2리 · 봉상2리(대낭골) · 광탄리봉황정 · 광탄삼거리 · 광탄문화마을 · 금곡리 · 마룡2리쪽박골 · 마룡삼거리 · 마룡리마내골 · 용문중고교 · 정내과의원앞 · 용문터미널 · 용문터미널 · 정내과의원앞 · 용문성당 · 용문중고교 · 마룡리마내골 · 마룡삼거리 · 마룡2리쪽박골 · 금곡리 · 광탄문화마을 · 광탄삼거리 · 광탄리봉황정 · 봉상2리 · 봉상삼거리 · 봉상2리보뜰마을 · 금강고속단월영업소 · 비룡육교 · 비룡리다리골 · 비룡리 · 가현리 · 용두3리 · 용두리 · 다대2리 · 다대리 · 다대1리 · 삼성2리 · 삼성리 · 유목정리 · 강원생활과학고앞 · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20120%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">133번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (28개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 무궁화공원 · 영안모자공장 · 폐차장 · 장전평1리 · 장전평(상) · 금룡사 · 삼마치리 · 삼마치 · 삼마치쉼터 · 솔골입구 · 원터입구 · 원터입구 · 솔골입구 · 솔골승강장 · 삼마치 · 삼마치리 · 금룡사 · 장전평2리 · 장전평1리 · 폐차장 · 영안모자공장 · 무궁화공원 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20133%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">150번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (53개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 화전1리(경로당) · 길골승강장 · 화전3리 · 오도치 · 백양치 · 굴업리 · 대명스키장 · 대명스키장 · 굴업리 · 백양치 · 오도치 · 화전3리 · 길골승강장 · 화전1리(경로당) · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20150%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">155번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (65개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 화전1리(경로당) · 길골승강장 · 화전3리 · 오도치 · 백양치 · 굴업리 · 대명스키장 · 대명스키장 · 대곡(하귀량) · 두미리 · 두미리종점 · 두미리종점 · 반곡초교 · 반곡 · 반곡망단이 · 밤나무골 · 밤나무골유원지 · 용장사입구 · 팔봉산주차장 · 팔봉산관광지 · 석화촌 · 어유포리 · 원소리승강장 · 원소리 · 원소리안말 · 역전평삼거리 · 역전평리 · 역전평사거리 · 역전평 · 조양2리 · 동산면사무소 · 능평휴게소 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20155%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">171번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (68개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 화전1리(경로당) · 길골승강장 · 화전3리 · 오도치 · 백양치 · 굴업리 · 대명스키장 · 대명스키장 · 대곡(하귀량) · 모곡리 · 한서 · 한서중학교 · 동막(점말) · 동막(아랫말) · 동막리(느티나무) · 동막리 · 동막리 · 동막리(느티나무) · 동막(아랫말) · 동막(점말) · 한서중학교 · 모곡리 · 대곡(하귀량) · 굴업리 · 백양치 · 오도치 · 화전3리 · 길골승강장 · 화전1리(경로당) · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20171%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">172번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (66개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 화전1리(경로당) · 길골승강장 · 화전3리 · 오도치 · 백양치 · 굴업리 · 대곡(하귀량) · 모곡리 · 한서 · 한서중학교 · 동막(점말) · 동막(아랫말) · 동막리(느티나무) · 동막리 · 동막리 · 동막리(느티나무) · 동막(아랫말) · 동막(점말) · 한서중학교 · 모곡리 · 대곡(하귀량) · 굴업리 · 백양치 · 오도치 · 화전3리 · 길골승강장 · 화전1리(경로당) · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20172%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">173번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (68개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 화전1리(경로당) · 길골승강장 · 화전3리 · 오도치 · 백양치 · 굴업리 · 대곡(하귀량) · 모곡리 · 한서 · 한서중학교 · 동막(점말) · 동막(아랫말) · 동막리(느티나무) · 동막리 · 동막리 · 동막리(느티나무) · 동막(아랫말) · 동막(점말) · 한서중학교 · 모곡리 · 대곡(하귀량) · 대명스키장 · 대명스키장 · 굴업리 · 백양치 · 오도치 · 화전3리 · 길골승강장 · 화전1리(경로당) · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20173%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">190번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (75개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 송학마을 · 하이트맥주 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평휴게소 · 부사원리 · 동산면사무소 · 조양2리 · 역전평 · 역전평리 · 역전평삼거리 · 원소리안말 · 원소리 · 원소리승강장 · 어유포삼거리 · 석화촌 · 팔봉산유원지 · 용장사입구 · 밤나무골유원지 · 밤나무골 · 반곡망단이 · 반곡교 · 반곡교 · 반곡 · 반곡초교 · 두미리 · 두미리 · 두미리종점 · 두미리종점 · 반곡초교 · 반곡 · 반곡망단이 · 밤나무골 · 밤나무골유원지 · 용장사입구 · 팔봉산주차장 · 팔봉산관광지 · 석화촌 · 어유포리 · 원소리승강장 · 원소리 · 원소리안말 · 역전평삼거리 · 역전평리 · 역전평사거리 · 역전평 · 조양2리 · 동산면사무소 · 능평휴게소 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20190%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">199번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (42개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 우렁쌈밥 · 약불사 · 갈골(하) · 갈골(상) · 먹실 · 안흥(하) · 안흥(상) · 삼마치2리 · 찜질방입구 · 높은터종점 · 높은터종점 · 찜질방입구 · 삼마치2리 · 안흥 · 안흥(하) · 먹실 · 갈골(상) · 갈골(하) · 약불사 · 우렁쌈밥 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20199%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">201번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (41개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 송정 · 굴운마을회관 · 굴운저수지 · 와동2리 · 와동2리마을회관 · 와동2리 · 와동1리 · 와동1리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20201%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">211번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (79개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 부대앞 · 구성포 · 구성포교 · 오림촌 · 오림촌쉼터 · 논틀말 · 논틀보건소 · 새말 · 무수터 · 무수터주유소 · 약수쉼터 · 기와집마을 · 기와잡마을상 · 다리 · 기와집마을작은도시미 · 샛터칡국수 · 샛터막국수 · 풍천리 · 학교앞 · 풍천리종점 · 덕밭재입구 · 학교앞 · 풍천리 · 샛터막국수 · 샛터칠국수 · 기와집마을작은도시미 · 다리 · 기와잡마을상 · 기와집마을 · 약수쉼터 · 무수터주유소 · 무수터 · 새말 · 논틀보건소 · 논틀말 · 오림촌쉼터 · 오림촌 · 구성포교 · 구성포 · 부대앞 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20211%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">220번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (56개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 성포교 · 건검리(하) · 건검리(상) · 고개 · 외삼포2리 · 외삼포삼거리 · 삼포초교 · 내삼포리 · 삼포쉼터 · 화촌중학교 · 외삼포리 · 부대앞 · 느티나무쉼터 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20220%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">230번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (75개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 느티나무쉼터 · 부대앞 · 외삼포리 · 화촌중학교 · 삼포쉼터 · 내삼포리 · 삼포초교 · 외삼포삼거리 · 외삼포2리 · 고개 · 건검리(상) · 건검리(하) · 성포교 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 새말 · 원평리 · 마을회관 · 원평교회 · 양계장 · 학교앞 · 학교앞 · 양계장 · 원평교회 · 마을회관 · 원평리 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20230%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">231번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (84개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 새말 · 원평리 · 마을회관 · 원평교회 · 양계장 · 학교앞 · 절골입구 · 성가리터 · 뒷말 · 농장입구 · 야시대마을회관 · 야시대종점 · 야시대마을회관 · 농장입구 · 뒷말 · 성가리터 · 절골입구 · 학교앞 · 양계장 · 원평교회 · 마을회관 · 원평리 · 성산2리 · 성산리 · 화촌초등학교 · 성포교 · 건검리(하) · 건검리(상) · 고개 · 외삼포2리 · 외삼포삼거리 · 삼포초교 · 내삼포리 · 삼포쉼터 · 화촌중학교 · 외삼포리 · 부대앞 · 느티나무쉼터 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20231%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">232번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (78개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 새말 · 원평리 · 마을회관 · 원평교회 · 양계장 · 학교앞 · 절골입구 · 성가리터 · 뒷말 · 농장입구 · 야시대마을회관 · 야시대종점 · 야시대마을회관 · 농장입구 · 뒷말 · 성가리터 · 절골입구 · 학교앞 · 양계장 · 원평교회 · 마을회관 · 원평리 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20232%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">235번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (71개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 주음치 · 주음치1교 · 백락사 · 주음치종점 · 백락사 · 주음치1교 · 주음치 · 성산2리 · 성산리 · 화촌초등학교 · 성포교 · 건검리(하) · 건검리(상) · 고개 · 외삼포2리 · 외삼포삼거리 · 삼포초교 · 내삼포리 · 삼포쉼터 · 화촌중학교 · 외삼포리 · 부대앞 · 느티나무쉼터 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20235%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">251번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (70개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 화양강휴게소 · 철정리 · 철정3리.향교골입구 · 역내리.가래뜰 · 지다치 · 천현 · 가리산종점 · 가리산종점 · 천현 · 지다치 · 역내리.가래뜰 · 철정3리.향교골입구 · 철정리 · 화양강휴게소 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20251%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">252번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (104개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 화양강휴게소 · 철정매표소 · 철정3리.향교골입구 · 역내리.가래뜰 · 지다치 · 천현 · 가리산종점 · 가리산종점 · 천현 · 지다치 · 역내리.평천.가리산휴양림 · 역내리.천감 · 천현1리.샘재 · 천현2리.모르골입구 · 자은승강장 · 자은 · 자은2리.두촌중학교앞 · 자은1리.원동입구 · 원동입구 · 자은3리 · 장남1리.남덕동 · 장남1리.원거리마을 · 장남1리.옥수수시험장 · 주유소앞 · 장남승강장 · 장남2리 · 장남2리 · 교회앞 · 장남2리 · 교회앞 · 장남2리 · 장남2리 · 장남2리.장사랑마을 · 주유소앞 · 장남1리.옥수수시험장 · 장남1리.원거리마을 · 장남1리.남덕동 · 자은3리.외후동 · 원동1리입구 · 자은1리.원동입구 · 자은 · 자은승강장 · 천현2리.모르골입구 · 천현1리.샘재 · 역내리.천감 · 역내리.평천.가리산휴양림 · 역내리.가래뜰 · 철정3리.향교골입구 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20252%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">260번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (77개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 느티나무쉼터 · 부대앞 · 외삼포리 · 화촌중학교 · 삼포쉼터 · 내삼포리 · 삼포초교 · 외삼포삼거리 · 외삼포리 · 삼포교 · 군업2리 · 나분들 · 군업 · 군업 · 군업2리.말골 · 조가터 · 답련밭 · 당무 · 삼거리 · 도광터종점 · 삼거리 · 당무 · 답련밭 · 조가터 · 군업2리.말골 · 군업 · 군업 · 나분들 · 군업2리 · 삼포교 · 외삼포리 · 외삼포삼거리 · 삼포초교 · 내삼포리 · 삼포쉼터 · 화촌중학교 · 외삼포리 · 부대앞 · 느티나무쉼터 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20260%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">280번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (102개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 화양강휴게소 · 철정리 · 철정3리.향교골입구 · 역내리.가래뜰 · 역내리.평천.가리산휴양림 · 역내리.천감 · 천현1리.샘재 · 천현2리.모르골입구 · 자은승강장 · 자은 · 자은2리.두촌중학교앞 · 자은1리.원동입구 · 원동리 · 원동리종점 · 원동리 · 원동입구 · 자은3리 · 자은3리 · 횟집 · 마을 · 고개 · 농장 · 농산물집하장 · 고개밑 · 회관 · 회관 · 고개밑 · 광암리종점 · 농산물집하장 · 농장 · 고개 · 마을 · 횟집 · 자은3리 · 원동1리입구 · 자은1리.원동입구 · 자은 · 자은승강장 · 천현2리.모르골입구 · 천현1리.샘재 · 역내리.천감 · 역내리.평천.가리산휴양림 · 역내리.가래뜰 · 철정3리.향교골입구 · 철정리 · 화양강휴게소 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20280%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">311번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (26개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 홍천터미널 · 홍천터미널 · 송학마을 · 하이트맥주 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 소매곡리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20311%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">312번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (27개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 홍천터미널 · 홍천터미널 · 송학마을 · 하이트맥주 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 소매곡리 · 홍천온천종점 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20312%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">313번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (43개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 송학마을 · 하이트맥주 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평휴게소 · 부사원리 · 동산면사무소 · 조양2리 · 역전평 · 역전평리 · 굴지리종점 · 장항리종점 · 굴지리종점 · 역전평 · 조양2리 · 동산면사무소 · 능평휴게소 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20313%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">320번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (52개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 송학마을 · 하이트맥주 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방(경로당) · 재구부대 · 재구교 · 강재구공원 · 갈공승강장 · 성동2리 · 무쇠막승강장 · 돌모루입구 · 돌모루승강장 · 용태리 · 성동1리 · 북방2리승강장 · 북방2리 · 북방2리(사곡마을) · 대룡승강장 · 정해암 · 연화사입구 · 사랑말종점 · 연화사입구 · 정해암 · 대룡승강장 · 북방2리(사곡마을) · 북방2리 · 북방2리승강장 · 성동1리 · 용태리 · 돌모루승강장 · 돌모루입구 · 무쇠막승강장 · 성동2리 · 갈공승강장 · 강재구공원 · 재구교 · 재구부대 · 북방(경로당) · 화동리 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20320%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">330번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (28개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 송학마을 · 하이트맥주 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 신아아파트 · 보령슈퍼 · 진리(학다리) · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20330%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">335번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (31개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 송학마을 · 하화계사거리 · 하화계리 · 하이트입구 · 하화계2리 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 중화계리 · 중화계구방앗간 · 능안마을 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20335%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">339번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (29개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 보령슈퍼 · 신아아파트 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평휴게소 · 부사원리 · 능평휴게소 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20339%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">380번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (56개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 송학마을 · 하이트맥주 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평휴게소 · 부사원리 · 동산면사무소 · 조양2리 · 역전평 · 역전평리 · 역전평삼거리 · 원소리안말 · 원소리 · 원소리승강장 · 팔봉(잠수교) · 팔봉2리마을회관 · 참살이마을(팔봉1리) · 팔봉(잠수교) · 노일리 · 노일리 · 원소리승강장 · 원소리 · 원소리안말 · 역전평삼거리 · 역전평리 · 역전평사거리 · 역전평 · 조양2리 · 동산면사무소 · 능평휴게소 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20380%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">390번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (34개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 보령슈퍼 · 신아아파트 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평휴게소 · 부사원리 · 동산면사무소 · 조양2리 · 역전평 · 본궁 · 부사원 · 능평휴게소 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20390%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">500번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 서석환승정류장</b> (45개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 느티나무쉼터 · 부대앞 · 외삼포리 · 화촌중학교 · 삼포쉼터 · 내삼포리 · 삼포초교 · 외삼포삼거리 · 외삼포리 · 삼포교 · 군업2리 · 나분들 · 군업 · 군업 · 군업2리.말골 · 군업1리 · 노루터 · 장평리 · 진들 · 심복골 · 응골 · 장평1리 · 솔치 · 장평리 · 어론삼거리 · 벼건조장 · 용두안 · 서석터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20500%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">501번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>서석환승정류장 → 홍천터미널</b> (51개 정류장) — 서석터미널 · 용두안 · 벼건조장 · 어론삼거리 · 장평리 · 솔치 · 장평1리 · 응골 · 심복골 · 진들 · 장평리 · 노루터 · 군업1리 · 군업2리.말골 · 군업 · 군업 · 나분들 · 군업2리 · 삼포교 · 외삼포리 · 외삼포2리 · 고개 · 건검리(상) · 건검리(하) · 성포교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20501%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">560번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>서석환승정류장 → 서석환승정류장</b> (5개 정류장) — 서석터미널 · 모둘자리 · 검산2리종점 · 검산리 · 서석터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20560%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">561번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>서석환승정류장 → 서석환승정류장</b> (8개 정류장) — 서석터미널 · 감두동 · 상군두리마을회관 · 상군두리교회 · 모둘자리 · 검산2리종점 · 검산리 · 서석터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20561%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">580번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>서석환승정류장 → 서석환승정류장</b> (20개 정류장) — 서석터미널 · 생곡1리 · 생곡1리 · 율전리 · 상뱃재승강장 · 괸돌 · 자운리 · 창촌리.양수교 · 창촌초등학교 · 내면시외버스터미널 · 내면시외버스터미널 · 창촌초등학교 · 창촌리.양수교 · 자운리 · 괸돌 · 상뱃재승강장 · 율전리 · 생곡1리 · 생곡1리 · 서석터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20580%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">581번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>창촌환승정류장 → 서석환승정류장</b> (14개 정류장) — 내면시외버스터미널 · 창촌초등학교 · 창촌리.양수교 · 자운리 · 괸돌 · 상뱃재승강장 · 율전리 · 생곡1리 · 생곡1리 · 상군두리교회 · 상군두리마을회관 · 상군두리입구 · 감두동 · 서석터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20581%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">590번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>서석환승정류장 → 서석환승정류장</b> (11개 정류장) — 서석터미널 · 생곡1리 · 생곡1리 · 신흥동승강장 · 방내3리 · 질과치 · 방내 · 질과치 · 생곡1리 · 생곡1리 · 서석터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20590%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">600번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (31개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 속초리 · 농협앞 · 홍천동면우체국 · 동면터미널 · 속초초교 · 용각 · 민박촌 · 수타사입구 · 수타사입구 · 민박촌 · 용각 · 속초초교 · 동면터미널 · 홍천동면우체국 · 농협앞 · 속초리 · 월드아파트 · 갈마곡2리 · 주공아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20600%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">601번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (38개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 속초리 · 농협앞 · 홍천동면우체국 · 고개정상 · 고개밑 · 구종점 · 동봉사종점 · 구종점 · 고개밑 · 고개정상 · 동면터미널 · 속초초교 · 용각 · 민박촌 · 수타사입구 · 수타사입구 · 민박촌 · 용각 · 속초초교 · 동면터미널 · 홍천동면우체국 · 농협앞 · 속초리 · 월드아파트 · 갈마곡2리 · 주공아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20601%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">610번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (42개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 속초리 · 농협앞 · 홍천동면우체국 · 홍천동면우체국 · 농협앞 · 속초리 · 방앗간 · 숫골 · 삼거리 · 삼현리 · 삼현리회관 · 방량리회관 · 방량리 · 방량리종점 · 방량리 · 방량리회관 · 삼현리회관 · 삼현리 · 삼거리 · 숫골 · 방앗간 · 속초리 · 농협앞 · 홍천동면우체국 · 홍천동면우체국 · 농협앞 · 속초리 · 월드아파트 · 갈마곡2리 · 주공아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20610%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">611번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (63개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 성수 · 방앗간 · 숫골 · 삼거리 · 삼현리 · 삼현리회관 · 방량리회관 · 방량리 · 방량리종점 · 방량리 · 방량리회관 · 삼현리회관 · 삼현리 · 삼거리 · 숫골 · 방앗간 · 속초리 · 농협앞 · 산수골 · 개운리 · 후동입구 · 마을회관 · 후동좀점 · 마을회관 · 후동입구 · 방량리입구 · 공주터입구 · 공주터회관 · 공주터종점 · 공주터회관 · 공주터입구 · 월운마을회관 · 월운교 · 월운종점 · 월운종점 · 월운교 · 월운마을회관 · 공주터입구 · 방량리입구 · 개운리 · 산수골 · 속초리 · 월드아파트 · 갈마곡2리 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20611%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">612번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (41개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 속초리 · 농협앞 · 산수골 · 개운리 · 후동입구 · 마을회관 · 후동좀점 · 마을회관 · 후동입구 · 방량리입구 · 공주터입구 · 공주터회관 · 공주터종점 · 공주터회관 · 공주터입구 · 월운마을회관 · 월운교 · 월운종점 · 월운종점 · 월운교 · 월운마을회관 · 공주터입구 · 방량리입구 · 개운리 · 산수골 · 속초리 · 월드아파트 · 갈마곡2리 · 주공아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20612%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">613번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (36개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 속초리 · 농협앞 · 산수골 · 개운리 · 방량리입구 · 공주터입구 · 공주터회관 · 공주터종점 · 공주터회관 · 공주터입구 · 월운마을회관 · 월운교 · 월운종점 · 월운종점 · 월운교 · 월운마을회관 · 공주터입구 · 방량리입구 · 개운리 · 산수골 · 속초리 · 월드아파트 · 갈마곡2리 · 주공아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20613%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">630번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (55개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 속초리 · 농협앞 · 홍천동면우체국 · 붉은봉 · 목장입구 · 속초저수지 · 소니골승강장.속초2리 · 노현승강장.노천1리 · 배나무거리승강장.노천1리 · 노천승강장.노천1리 · 노장.노천분교 · 노장승강장.노천1리 · 제1야수교 · 새목 · 노천2리 · 화방 · 화곡 · 저수지 · 좌운리 · 좌운종점 · 좌운종점 · 좌운리 · 저수지 · 화곡 · 화방 · 노천2리 · 새목 · 제1야수교 · 노장승강장.노천1리 · 노장.노천분교 · 노천승강장.노천1리 · 배나무거리승강장.노천1리 · 노현승강장.노천1리 · 소니골승강장.속초2리 · 속초저수지 · 목장입구 · 붉은봉 · 홍천동면우체국 · 농협앞 · 속초리 · 월드아파트 · 갈마곡2리 · 주공아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20630%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">631번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (58개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 속초리 · 농협앞 · 홍천동면우체국 · 붉은봉 · 목장입구 · 속초저수지 · 소니골승강장.속초2리 · 노현승강장.노천1리 · 배나무거리승강장.노천1리 · 노천승강장.노천1리 · 노장.노천분교 · 노장승강장.노천1리 · 제1야수교 · 새목 · 노천2리 · 화방 · 화곡 · 저수지 · 좌운리 · 좌운종점 · 예의촌입구 · 예의촌종점 · 예의촌입구 · 좌운종점 · 좌운리 · 저수지 · 화곡 · 화방 · 노천2리 · 새목 · 제1야수교 · 노장승강장.노천1리 · 노장.노천분교 · 노천승강장.노천1리 · 배나무거리승강장.노천1리 · 노현승강장.노천1리 · 소니골승강장.속초2리 · 속초저수지 · 목장입구 · 붉은봉 · 홍천동면우체국 · 농협앞 · 속초리 · 월드아파트 · 갈마곡2리 · 주공아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20631%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">633번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (69개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 속초리 · 농협앞 · 홍천동면우체국 · 붉은봉 · 목장입구 · 속초저수지 · 소니골승강장.속초2리 · 노현승강장.노천1리 · 배나무거리승강장.노천1리 · 노천승강장.노천1리 · 노장.노천분교 · 노장승강장.노천1리 · 공작동 · 공작산종점 · 물골종점 · 물골종점 · 공작산종점 · 공작동 · 제1야수교 · 새목 · 노천2리 · 화방 · 화곡 · 저수지 · 좌운리 · 좌운종점 · 좌운종점 · 좌운리 · 저수지 · 화곡 · 화방 · 노천2리 · 새목 · 제1야수교 · 노장승강장.노천1리 · 노장.노천분교 · 노천승강장.노천1리 · 배나무거리승강장.노천1리 · 노천신촌 · 노천1교앞 · 노현승강장.노천1리 · 소니골승강장.속초2리 · 속초저수지 · 목장입구 · 붉은봉 · 홍천동면우체국 · 농협앞 · 속초리 · 월드아파트 · 갈마곡2리 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20633%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">650번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (56개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 속초리 · 농협앞 · 홍천동면우체국 · 붉은봉 · 목장입구 · 속초저수지 · 소니골승강장.속초2리 · 노현승강장.노천1리 · 배나무거리승강장.노천1리 · 노천승강장.노천1리 · 노장.노천분교 · 노장승강장.노천1리 · 공작동 · 공작산종점 · 물골종점 · 고개 · 약수터 · 야촌 · 벼건조장 · 용두안 · 서석터미널 · 벼건조장 · 어론삼거리 · 야촌 · 약수터 · 고개 · 물골종점 · 공작산종점 · 공작동 · 노장승강장.노천1리 · 노장.노천분교 · 노천승강장.노천1리 · 배나무거리승강장.노천1리 · 노현승강장.노천1리 · 소니골승강장.속초2리 · 속초저수지 · 목장입구 · 붉은봉 · 홍천동면우체국 · 농협앞 · 속초리 · 월드아파트 · 갈마곡2리 · 주공아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20650%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">651번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (58개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 주공아파트 · 갈마곡2리 · 월드아파트 · 삼거리 · 속초리 · 농협앞 · 홍천동면우체국 · 붉은봉 · 목장입구 · 속초저수지 · 소니골승강장.속초2리 · 노현승강장.노천1리 · 배나무거리승강장.노천1리 · 노천승강장.노천1리 · 노장.노천분교 · 노장승강장.노천1리 · 공작동 · 공작산종점 · 물골종점 · 고개 · 약수터 · 야촌 · 벼건조장 · 용두안 · 서석터미널 · 벼건조장 · 어론삼거리 · 야촌 · 약수터 · 고개 · 물골종점 · 공작산종점 · 공작동 · 노장승강장.노천1리 · 노장.노천분교 · 노천승강장.노천1리 · 배나무거리승강장.노천1리 · 노천신촌 · 노천1교앞 · 노현승강장.노천1리 · 소니골승강장.속초2리 · 속초저수지 · 목장입구 · 붉은봉 · 홍천동면우체국 · 농협앞 · 속초리 · 월드아파트 · 갈마곡2리 · 주공아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20651%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">703번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (110개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 화양강휴게소 · 철정리 · 철정검문소 · 아오라지 · 솔골 · 화상대1리 · 화상대1리 · 정신들 · 답풍리부대앞 · 답풍리 · 도관1리.떼소 · 도관리 · 내촌중학교 · 도관리회관 · 도관리회관 · 내촌중학교 · 사갑 · 석곡리.안실 · 서곡리.받실 · 서곡리 · 와야1리 · 와야회관 · 와야초교 · 망전 · 수작골 · 깨들 · 장수원 · 점말 · 새말 · 새말종점 · 새말 · 점말 · 장수원 · 깨들 · 수작골 · 망전 · 와야초교 · 와야회관 · 와야1리 · 서곡리 · 서곡리.받실 · 석곡리.안실 · 사갑 · 도관리 · 도관1리.떼소 · 답풍리 · 답풍리부대앞 · 정신들 · 화상대1리 · 화상대1리 · 솔골 · 아오라지 · 2리입구 · 철정검문소 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20703%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">750번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 서석환승정류장</b> (61개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 화양강휴게소 · 철정리 · 철정검문소 · 아오라지 · 솔골 · 화상대1리 · 화상대1리 · 정신들 · 답풍리부대앞 · 답풍리 · 도관1리.떼소 · 도관리 · 사갑 · 석곡리.안실 · 서곡리.받실 · 서곡리 · 와야1리 · 와야회관 · 와야초교 · 망전 · 수작골 · 깨들 · 동창입구 · 동창초교 · 동창농협 · 팔렬중고등학교 · 가루개 · 절골 · 수와초교 · 수하교회 · 항곡 · 수하1리 · 가곡 · 서석터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20750%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">750번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>서석환승정류장 → 홍천터미널</b> (63개 정류장) — 서석터미널 · 용두안 · 가곡 · 수하1리 · 항곡 · 수하교회 · 수와초교 · 절골 · 가루개 · 팔렬중고등학교 · 동창농협 · 동창초교 · 동창입구 · 깨들 · 수작골 · 망전 · 와야초교 · 와야회관 · 와야1리 · 서곡리 · 서곡리.받실 · 석곡리.안실 · 사갑 · 도관리 · 도관1리.떼소 · 답풍리 · 답풍리부대앞 · 정신들 · 화상대1리 · 화상대1리 · 솔골 · 아오라지 · 2리입구 · 철정검문소 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20750%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">751번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 서석환승정류장</b> (68개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 화양강휴게소 · 철정리 · 철정검문소 · 아오라지 · 솔골 · 화상대1리 · 화상대1리 · 정신들 · 답풍리부대앞 · 답풍리 · 도관1리.떼소 · 도관리 · 사갑 · 석곡리.안실 · 서곡리.받실 · 서곡리 · 와야1리 · 와야회관 · 와야초교 · 망전 · 수작골 · 깨들 · 장수원 · 점말 · 새말 · 새말종점 · 새말 · 점말 · 장수원 · 동창입구 · 동창초교 · 동창농협 · 팔렬중고등학교 · 가루개 · 절골 · 수와초교 · 수하교회 · 항곡 · 수하1리 · 가곡 · 서석터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20751%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">751번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>서석환승정류장 → 홍천터미널</b> (70개 정류장) — 서석터미널 · 용두안 · 가곡 · 수하1리 · 항곡 · 수하교회 · 수와초교 · 절골 · 가루개 · 팔렬중고등학교 · 동창농협 · 동창초교 · 동창입구 · 장수원 · 점말 · 새말 · 새말종점 · 새말 · 점말 · 장수원 · 깨들 · 수작골 · 망전 · 와야초교 · 와야회관 · 와야1리 · 서곡리 · 서곡리.받실 · 석곡리.안실 · 사갑 · 도관리 · 도관1리.떼소 · 답풍리 · 답풍리부대앞 · 정신들 · 화상대1리 · 화상대1리 · 솔골 · 아오라지 · 2리입구 · 철정검문소 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20751%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">752번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>서석환승정류장 → 홍천터미널</b> (67개 정류장) — 서석터미널 · 용두안 · 가곡 · 수하1리 · 항곡 · 수하교회 · 수와초교 · 절골 · 가루개 · 팔렬중고등학교 · 동창농협 · 동창초교 · 동창입구 · 깨들 · 수작골 · 망전 · 와야초교 · 와야회관 · 와야1리 · 서곡리 · 서곡리.받실 · 석곡리.안실 · 사갑 · 내촌중학교 · 도관리회관 · 도관리회관 · 내촌중학교 · 도관리 · 도관1리.떼소 · 답풍리 · 답풍리부대앞 · 정신들 · 화상대1리 · 화상대1리 · 솔골 · 아오라지 · 2리입구 · 철정검문소 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20752%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">980번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>창촌환승정류장 → 창촌환승정류장</b> (20개 정류장) — 내면시외버스터미널 · 창촌초등학교 · 창촌리.양수교 · 자운리 · 괸돌 · 상뱃재승강장 · 율전리 · 신흥동승강장 · 방내3리 · 질과치 · 방내 · 질과치 · 율전리 · 상뱃재승강장 · 괸돌 · 자운리 · 창촌리.양수교 · 창촌초등학교 · 창촌시장 · 내면시외버스터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20980%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">110-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (37개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 강원생활과학고앞 · 강원생활과학고앞 · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20110-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">115-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (57개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 홍천정보과학고교후문 · 유목정 · 신대1리 · 신대1리(샛말) · 신대1리 · 고음실 · 협신초교 · 시동1리승강장 · 시동교회 · 시동편의점 · 동은승강장 · 신대서은승강장 · 신대하은승강장 · 신대1리 · 신대1리(샛말) · 신대1리 · 유목정 · 홍천정보과학고교후문 · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20115-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">133-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (29개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 무궁화공원 · 영안모자공장 · 폐차장 · 장전평1리 · 장전평(상) · 금룡사 · 삼마치리 · 삼마치 · 삼마치쉼터 · 솔골입구 · 원터입구 · 원터 · 원터입구 · 솔골입구 · 솔골승강장 · 삼마치 · 삼마치리 · 금룡사 · 장전평2리 · 장전평1리 · 폐차장 · 영안모자공장 · 무궁화공원 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20133-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">150-2번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (54개 정류장) — 홍천터미널 · 한전앞 · 화랑아파트 · 검문소 · 화랑마을 · 하화계리 · 삼호아파트 · 의무대 · 오리나무정 · 하오안리 · 양지마을 · 상오안리농공단지 · 동해주유소 · 상오안리 · 월천리 · 월천리(하) · 아파트앞 · 월천리(가작골) · 명동리입구 · 양덕원터미널 · 화전1리(경로당) · 길골승강장 · 화전3리 · 오도치 · 백양치 · 굴업리 · 대곡2리종점 · 대명스키장 · 대명스키장 · 굴업리 · 백양치 · 오도치 · 화전3리 · 길골승강장 · 화전1리(경로당) · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20150-2%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">155-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (67개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 송학마을 · 하이트맥주 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평휴게소 · 부사원리 · 동산면사무소 · 조양2리 · 역전평 · 역전평리 · 역전평삼거리 · 원소리안말 · 원소리 · 원소리승강장 · 어유포삼거리 · 석화촌 · 팔봉산유원지 · 용장사입구 · 밤나무골유원지 · 밤나무골 · 반곡망단이 · 반곡교 · 반곡초교 · 두미리종점 · 두미리종점 · 두미리 · 대곡(하귀량) · 대명스키장 · 대명스키장 · 굴업리 · 백양치 · 오도치 · 화전3리 · 길골승강장 · 화전1리(경로당) · 양덕원터미널 · 명동리입구 · 월천리(가작골) · 월천리삼거리 · 며느리고개중간 · 상오안리 · 예비군훈련장입구 · 농공단지 · 오안초교 · 하오안리 · 오리나무정 · 판사곡 · 하오안리 · 하화계리 · 화랑마을 · 검문소 · 화랑아파트 · 한전앞 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20155-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">201-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (40개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 와동1리 · 와동1리 · 와동2리 · 와동2리마을회관 · 와촌 · 굴운리 · 굴운마을회관 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20201-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">212-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (81개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 부대앞 · 구성포 · 구성포교 · 오림촌 · 오림촌쉼터 · 논틀말 · 논틀보건소 · 새말 · 무수터 · 무수터주유소 · 약수쉼터 · 기와집마을 · 기와잡마을상 · 다리 · 기와집마을작은도시미 · 샛터칡국수 · 샛터막국수 · 풍천리 · 학교앞 · 덕밭재입구 · 덕밭재종점 · 풍천리종점 · 덕밭재입구 · 학교앞 · 풍천리 · 샛터막국수 · 샛터칠국수 · 기와집마을작은도시미 · 다리 · 기와잡마을상 · 기와집마을 · 약수쉼터 · 무수터주유소 · 무수터 · 새말 · 논틀보건소 · 논틀말 · 오림촌쉼터 · 오림촌 · 구성포교 · 구성포 · 부대앞 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20212-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">220-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (56개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 느티나무쉼터 · 부대앞 · 외삼포리 · 화촌중학교 · 삼포쉼터 · 내삼포리 · 삼포초교 · 외삼포삼거리 · 외삼포2리 · 고개 · 건검리(상) · 건검리(하) · 성포교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20220-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">231-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (86개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 느티나무쉼터 · 부대앞 · 외삼포리 · 화촌중학교 · 삼포쉼터 · 내삼포리 · 삼포초교 · 외삼포삼거리 · 외삼포2리 · 고개 · 건검리(상) · 건검리(하) · 성포교 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 새말 · 원평리 · 마을회관 · 원평교회 · 양계장 · 학교앞 · 절골입구 · 성가리터 · 뒷말 · 농장입구 · 야시대마을회관 · 야시대종점 · 야시대마을회관 · 농장입구 · 뒷말 · 성가리터 · 절골입구 · 학교앞 · 양계장 · 원평교회 · 마을회관 · 원평리 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20231-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">235-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (71개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 느티나무쉼터 · 부대앞 · 외삼포리 · 화촌중학교 · 삼포쉼터 · 내삼포리 · 삼포초교 · 외삼포삼거리 · 외삼포2리 · 고개 · 건검리(상) · 건검리(하) · 성포교 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 주음치 · 주음치1교 · 백락사 · 주음치종점 · 백락사 · 주음치1교 · 주음치 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20235-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">270-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (65개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 화양강휴게소 · 철정리 · 철정2리 · 2리입구 · 마을회관 · 철정2리종점 · 2리입구 · 2리입구 · 철정검문소 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20270-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">280-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (102개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 화촌면사무소 · 화촌초등학교 · 교회앞 · 성산리 · 성산2리 · 화양강휴게소 · 철정리 · 철정3리.향교골입구 · 역내리.가래뜰 · 역내리.평천.가리산휴양림 · 역내리.천감 · 천현1리.샘재 · 천현2리.모르골입구 · 자은승강장 · 자은 · 자은2리.두촌중학교앞 · 자은1리.원동입구 · 원동입구 · 자은3리 · 자은3리 · 횟집 · 마을 · 고개 · 농장 · 농산물집하장 · 고개밑 · 회관 · 회관 · 고개밑 · 광암리종점 · 농산물집하장 · 농장 · 고개 · 마을 · 횟집 · 자은3리 · 원동리 · 원동리종점 · 원동리 · 원동1리입구 · 자은1리.원동입구 · 자은 · 자은승강장 · 천현2리.모르골입구 · 천현1리.샘재 · 역내리.천감 · 역내리.평천.가리산휴양림 · 역내리.가래뜰 · 철정3리.향교골입구 · 철정리 · 화양강휴게소 · 성산2리 · 성산리 · 화촌초등학교 · 화촌면사무소 · 진격아파트 · 성산리 · 백이동 · 진등고개 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20280-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">320-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (53개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 송학마을 · 하이트맥주 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방(경로당) · 재구부대 · 재구교 · 강재구공원 · 갈공승강장 · 성동2리 · 무쇠막승강장 · 돌모루입구 · 돌모루승강장 · 용태리 · 성동1리 · 북방2리승강장 · 북방2리 · 북방2리(사곡마을) · 대룡승강장 · 정해암 · 연화사입구 · 사랑말종점 · 연화사입구 · 정해암 · 대룡승강장 · 북방2리(사곡마을) · 북방2리 · 북방2리승강장 · 성동1리 · 용태리 · 돌모루승강장 · 돌모루입구 · 무쇠막승강장 · 성골종점 · 성동2리 · 갈공승강장 · 강재구공원 · 재구교 · 재구부대 · 북방(경로당) · 화동리 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20320-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">330-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (26개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 보령슈퍼 · 신아아파트 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20330-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">380-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (56개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 홍천여고 · 송학마을 · 하이트맥주 · 공병대앞정류장 · 화계삼거리 · 삼거리 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평휴게소 · 부사원리 · 동산면사무소 · 조양2리 · 역전평 · 역전평리 · 역전평삼거리 · 원소리안말 · 원소리 · 원소리승강장 · 팔봉(잠수교) · 팔봉2리마을회관 · 참살이마을(팔봉1리) · 팔봉(잠수교) · 노일리 · 노일리 · 원소리승강장 · 원소리 · 원소리안말 · 역전평삼거리 · 역전평리 · 역전평사거리 · 역전평 · 조양2리 · 동산면사무소 · 능평휴게소 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20380-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">390-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 홍천터미널</b> (33개 정류장) — 홍천터미널 · 신장대리 · 진리.학다리 · 보령슈퍼 · 신아아파트 · 북방면사무소 · 북방면사무소앞 · 북방 · 홍천온천앞 · 능평리 · 주유소 · 능평리 · 능평리 · 능평휴게소 · 부사원리 · 본궁 · 역전평 · 조양2리 · 동산면사무소 · 능평휴게소 · 능평리 · 능평리 · 능평리 · 홍천온천앞 · 북방 · 북방면사무소앞 · 삼거리 · 화계삼거리 · 공병대앞정류장 · 군악대 · 하이트입구 · 송학마을 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20390-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">500-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>서석환승정류장 → 홍천터미널</b> (49개 정류장) — 서석터미널 · 용두안 · 벼건조장 · 어론삼거리 · 장평리 · 솔치 · 장평1리 · 응골 · 심복골 · 진들 · 장평리 · 노루터 · 군업1리 · 군업2리.말골 · 군업 · 군업 · 나분들 · 군업2리 · 삼포교 · 외삼포리 · 외삼포삼거리 · 삼포초교 · 내삼포리 · 삼포쉼터 · 화촌중학교 · 외삼포리 · 부대앞 · 느티나무쉼터 · 구성포리.신내 · 송정 · 아랫송정리 · 결운승강장 · 결운2리 · 결운승강장 · 결운1리 · 결운1리 · 두루봉승강장 · 주봉승강장 · 홍천농고 · 신행정타운 · 항공대 · 상하수도사업소 · 왕벌상회 · 석화초교 · 태림아파트 · 진삼거리 · 홍천군청입구 · 신장대리 · 홍천터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20500-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+<p class="nm" style="margin-top:12px">501-1번 <span class="meta">농어촌(일반)버스</span></p>
+<p class="desc"><b>홍천터미널 → 서석환승정류장</b> (53개 정류장) — 홍천터미널 · 신장대리 · 종합군종합사회복지관 · 화양교 · 형제주유소 · 갈마곡리 · 태학리 · 항공대 · 신행정타운 · 홍천농고 · 주봉승강장 · 두루봉승강장 · 결운1리 · 결운승강장 · 결운2리 · 결운승강장 · 아랫송정리 · 구성포리.신내 · 진등고개 · 백이동 · 성산1리.일건 · 진격아파트 · 성포교 · 건검리(하) · 건검리(상) · 고개 · 외삼포2리 · 외삼포리 · 삼포교 · 군업2리 · 나분들 · 군업 · 군업 · 군업2리.말골 · 군업1리 · 노루터 · 장평리 · 진들 · 심복골 · 응골 · 장평1리 · 솔치 · 장평리 · 어론삼거리 · 벼건조장 · 용두안 · 감두동 · 상군두리마을회관 · 상군두리교회 · 모둘자리 · 검산2리종점 · 검산리 · 서석터미널</p>
+<p class="links"><a href="https://map.kakao.com/?q=%ED%99%8D%EC%B2%9C%20501-1%EB%B2%88%EB%B2%84%EC%8A%A4" target="_blank" rel="nofollow noopener">카카오맵 노선 보기</a></p>
+</div></main>
+<footer><div class="wrap">
+<h2>이 사이트의 가이드</h2>
+<ul>
+<li><a href="https://seosan-info.github.io/hongcheon/">🏠 홍천군 생활정보</a></li><li><a href="https://seosan-info.github.io/hongcheon/guide/">가이드 전체</a></li><li><a href="https://seosan-info.github.io/hongcheon/guide/hospital/">🏥 병의원·약국</a></li><li><a href="https://seosan-info.github.io/hongcheon/guide/mart/">🛒 마트·편의</a></li><li><a href="https://seosan-info.github.io/hongcheon/guide/sports/">💪 운동·체육</a></li><li><a href="https://seosan-info.github.io/hongcheon/guide/kids/">🛝 놀이터·키즈</a></li><li><a href="https://seosan-info.github.io/hongcheon/guide/trip/">🚗 아이 나들이</a></li><li><a href="https://seosan-info.github.io/hongcheon/guide/event/">🎉 축제·공연</a></li><li><a href="https://seosan-info.github.io/hongcheon/guide/deal/">🎁 내주변할인</a></li><li><a href="https://seosan-info.github.io/hongcheon/guide/bus/">🚌 버스노선표</a></li><li><a href="https://seosan-info.github.io/hongcheon/guide/dong/">🏘️ 동·읍·면별 10곳</a></li>
+</ul>
+<p class="fine">홍천군 생활정보는 병의원·약국, 마트·편의점, 운동·시설, 놀이터·키즈카페, 아이 나들이, 축제·공연, 할인 이벤트, 버스노선표를 한 장에 모은 동네 생활정보 사이트입니다. 이 페이지는 검색으로 바로 찾아올 수 있도록 같은 자료를 이름·주소·전화와 함께 정리한 것입니다. 영업시간·요금·운행 시각은 바뀔 수 있으니 방문 전에 원본 사이트나 해당 업소에 확인하세요.</p>
+</div></footer>
+</body>
+</html>
